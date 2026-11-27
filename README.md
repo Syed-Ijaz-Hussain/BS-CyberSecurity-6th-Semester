@@ -1,31 +1,38 @@
-BS Cyber Security – 6th Semester Labs
+# BS Cyber Security — 6th Semester Labs
 
-Student Name: Syed Ijaz Hussain
-Program: BS Cyber Security
-University: Riphah International University
+**Student:** Syed Ijaz Hussain  
+**Program:** BS Cyber Security  
+**University:** Riphah International University
 
-Semester Overview
+## Overview
 
-This repository contains practical laboratory work and technical documentation for my 6th Semester in BS Cyber Security.
+This repository documents practical laboratory work and technical learning completed during the 6th semester of the BS Cyber Security program.
 
-The purpose of this repository is to:
+It is intended to:
 
-Document hands-on cybersecurity labs
+- Organize academic lab work and technical notes.
+- Document practical exercises and the tools used.
+- Demonstrate learning progress through clear documentation.
+- Provide a reference for reviewing completed lab activities.
 
-Demonstrate practical skills
+## Subjects Covered
 
-Build a structured academic portfolio
+- Digital Forensics Lab
+- Malware Analysis
+- Web Application Security
 
-Show progression in technical learning
+## Documentation Standard
 
-🛡 Subjects Covered
+Where applicable, each lab should include:
 
-Digital Forensics Lab
+1. **Objective** — what the exercise is intended to demonstrate.
+2. **Environment** — operating system, lab setup, and tools.
+3. **Procedure** — the steps performed.
+4. **Observations** — relevant outputs and findings.
+5. **Conclusion** — what was learned from the exercise.
 
-Malware analysis
+Only include results from exercises that were actually performed. Do not publish passwords, private keys, personal data, or sensitive lab information.
 
-Web Application Security
+---
 
-Goal
-
-To develop practical expertise in cybersecurity tools, forensic investigation techniques, and Malware analysis while maintaining professional documentation standards.
+*Academic laboratory documentation for learning and reference.*
